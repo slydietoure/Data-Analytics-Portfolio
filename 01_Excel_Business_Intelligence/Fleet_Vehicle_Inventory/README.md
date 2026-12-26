@@ -1,22 +1,26 @@
 # Fleet Vehicle Inventory Analysis
 
-**Tool:** Microsoft Excel  
+**Course:** Excel for Data Analysis: Essential Skills & Techniques  
+**Tool:** Microsoft Excel for the Web  
 **Date:** October 2026
 
 ## Project Overview
 
-Analyzed company fleet inventory data to summarize vehicle counts, types, and attributes, supporting operational reporting and decision-making.
+Completed a two-part data analysis project involving the cleaning, preparation, and analysis of real-world fleet inventory data to examine equipment usage and departmental distribution.
 
 ## Key Tasks
 
-- Imported and cleaned raw inventory data by removing duplicates, correcting formats, and trimming unnecessary whitespace.
-- Created pivot tables and charts to analyze vehicles by make, model, and year.
-- Used filtering, sorting, and lookup functions (VLOOKUP/XLOOKUP) to organize and analyze inventory information.
+- Identified and corrected data quality issues, including missing values, duplicate records, and inconsistent formatting.
+- Cleaned and prepared the fleet inventory dataset for analysis.
+- Created PivotTables to analyze equipment usage and departmental distribution.
+- Examined the results to identify insights into fleet inventory and equipment allocation.
 
 ## Tools & Techniques
 
-- Microsoft Excel
-- Data Cleaning
-- Pivot Tables and Charts
-- VLOOKUP / XLOOKUP
-- Data Analysis and Reporting
+- Microsoft Excel for the Web
+- Data Cleaning and Preparation
+- Missing Value Handling
+- Duplicate Identification
+- Data Formatting
+- PivotTables
+- Data Analysis

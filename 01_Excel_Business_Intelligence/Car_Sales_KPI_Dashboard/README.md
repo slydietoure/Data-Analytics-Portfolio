@@ -24,3 +24,13 @@ Completed a two-part data visualization and dashboard project using a simulated 
 - Data Visualization
 - KPI Reporting
 - Interactive Dashboards
+
+## Dashboard Screenshots
+
+### Sales Dashboard
+
+![Sales Dashboard](Sales%20Dashboard.png)
+
+### Service Dashboard
+
+![Service Dashboard](Service%20Dashboard.png)

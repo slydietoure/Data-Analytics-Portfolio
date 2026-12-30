@@ -24,3 +24,7 @@ Analyzed historical stock prices and quarterly revenue for Tesla and GameStop to
 - BeautifulSoup and Requests
 - Data Cleaning and Analysis
 - Plotly Data Visualization
+
+## Project Files
+
+- [Jupyter Notebook – Stock Price and Revenue Analysis](Analyzing%20Historical%20Stock_Revenue%20Data%20and%20Building%20a%20Dashboard.ipynb)
